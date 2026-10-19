@@ -4,6 +4,10 @@ Ik heb de toegankelijkheid getest van een website uit mijn eigen omgeving en ik 
 
 De website: https://www.delarensemanege.nl/
 
+https://www.rivm.nl/
+
+https://www.nettorama.nl/
+
 ### Lighthouse Accessibility test
 Lighthouse zit Google Chrome. Ik begon daar de toegankelijkheid te testen.
 
