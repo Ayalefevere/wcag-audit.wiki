@@ -8,7 +8,8 @@ De manege: https://www.delarensemanege.nl/
 Lighthouse zit Google Chrome. Ik begon daar de toegankelijkheid te testen.
 
 **De website van mijn manege**
-<img width="1920" height="1080" alt="larensemanege-lighthousetest" src="https://github.com/user-attachments/assets/23c03319-b686-438d-80cd-508aba703912" />
+<img width="590" height="783" alt="larensemanege-lighthousetest2" src="https://github.com/user-attachments/assets/bf8af3ad-c2b0-4aef-9699-92b4876ec690" />
+
 
 **Testproblemen**
 * Sommige foto's in de footer hebben geen alt. Oplossing: Je kunt het oplossen door een `alt` toe te voegen.
