@@ -1,8 +1,8 @@
 **Opdracht is doe een WCAG audit op een bestaande website uit eigen omgeving en rapporteer daarover.**
 
-Ik heb de toegankelijkheid getest van een website uit mijn eigen omgeving en ik heb gekozen voor de website van mijn manege (paardrijden) en de website van waar mijn moeder werkt. 
+Ik heb de toegankelijkheid getest van een website uit mijn eigen omgeving en ik heb gekozen voor de website van mijn manege (paardrijden).
 
-De manege: https://www.delarensemanege.nl/
+De website link van de manege: https://www.delarensemanege.nl/
 
 ### Lighthouse Accessibility test
 Lighthouse zit Google Chrome. Ik begon daar de toegankelijkheid te testen.
