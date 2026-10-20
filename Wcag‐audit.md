@@ -23,6 +23,20 @@ Lighthouse zit Google Chrome. Ik begon daar de toegankelijkheid te testen.
 * [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5. - Je kunt inzoomen op de pagina.
 * Document has a <title> element. - Dat zorgt ervoor dat screenreaders een overview krijgen over de pagina. En gebruikers van zoekmachines gebruiken de titel om te bepalen od de pagina relevant is voor de zoekopdracht.
 * Links are distinguishable without relying on color. Links/buttons hoeven niet op te vallen met een kleur. Vooral voor mensen die kleurenblind zijn of scherm heeft waarbij kleuren slecht te onderscheiden zijn.
-* List items (<li>) are contained within <ul>, <ol> or <menu> parent elements. - Screenreaders willen dat een `li` in een `ul` of `ol` element bevinden zodat het goed kan worden voorgelezen.
+* List items `li` are contained within `ul`, `ol` or `menu` parent elements. - Screenreaders willen dat een `li` in een `ul` of `ol` element bevinden zodat het goed kan worden voorgelezen.
+
+**A11Y Project checklist**
+Ja het klopt dat veel checks hetzelfde zijn.
+
+**How To Do an Accessibility Review**
+Keyboard: Als ik tab knop gebruik, dan selecteert die alle linkjes steeds. En gaat steeds naar de volgende link.
+
+Screen reader:
+Niet alle foto's hebben een alt, want daar kwam ik al achter tijdens de lighthouse test. De reading mode in Chrome leest alleen de teksten op. Ik zie geen afbeeldingen en deze noemt die ook niet van wat in de alt staat.
+
+NVA Screenreader werkte meteen. Het heeft een engels accent op Nederlandse tekst. Het leest de teksten goed voor, maar de foto's leest die niet goed.
+
+Headings and landmarks:
+Er zit geen goede headings in. Dat had ik al gezien bij de lighthouse test. En er mist een main landmark in de body. 
 
 
