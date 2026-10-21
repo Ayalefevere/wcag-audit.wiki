@@ -7,9 +7,7 @@ De website link van de manege: https://www.delarensemanege.nl/
 ### Lighthouse Accessibility test
 Lighthouse zit Google Chrome. Ik begon daar de toegankelijkheid te testen.
 
-**De website van mijn manege**
 <img width="590" height="783" alt="larensemanege-lighthousetest2" src="https://github.com/user-attachments/assets/bf8af3ad-c2b0-4aef-9699-92b4876ec690" />
-
 
 **Testproblemen**
 * Sommige foto's in de footer hebben geen alt. Oplossing: Je kunt het oplossen door een `alt` toe te voegen.
@@ -41,4 +39,9 @@ De Windows Narrator screenreader leest de foto's voor die een alt hebben dus all
 **Headings and landmarks:**
 Er zit geen goede headings in. Dat had ik al gezien bij de lighthouse test. En er mist een main landmark in de body. 
 
+
+## Andere problemen
+Op de homepagina zie je rondjes en als je over dat witte vlak hovert, dan komen er pijltjes aan de linker- en rechterkant. Daar zitten foto's, maar alle foto's kan ik niet zien.
+
+<img width="1887" height="851" alt="homepagina-manege" src="https://github.com/user-attachments/assets/72312962-6af0-4e53-ad42-e9146598ca66" />
 
