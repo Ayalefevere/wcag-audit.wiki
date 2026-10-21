@@ -28,6 +28,8 @@ Lighthouse zit Google Chrome. Ik begon daar de toegankelijkheid te testen.
 Ja het klopt dat veel checks hetzelfde zijn.
 
 ## How To Do an Accessibility Review
+De website: https://web.dev/articles/how-to-review
+
 **Keyboard:** Als ik tab knop gebruik, dan selecteert die alle linkjes steeds. En gaat steeds naar de volgende link.
 
 **Screen reader:**
